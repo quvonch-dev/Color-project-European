@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Project European - Inspired Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/media.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav-wrapper">
+      <a href="#" class="logo" aria-label="Color Project European">
+        <span class="logo-mark"></span>
+        <span class="logo-text">CPE</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#markets">Markets</a>
+        <a href="#process">Process</a>
+        <a href="#about">Who we are</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+
+      <div class="nav-actions">
+        <select class="lang-select" aria-label="Choose language">
+          <option>English</option>
+          <option>Italiano</option>
+          <option>Español</option>
+        </select>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <span class="paint paint-1"></span>
+        <span class="paint paint-2"></span>
+        <span class="paint paint-3"></span>
+        <span class="paint paint-4"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Personalized color fan decks</p>
+          <h1>Color samples made for every industry.</h1>
+          <p class="hero-text">
+            A modern presentation for fan decks, color charts, brochures and custom sample systems.
+            Built with clean HTML, CSS and JavaScript.
+          </p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-dark">Discover products</a>
+            <a href="#contacts" class="btn btn-light">Contact us</a>
+          </div>
+        </div>
+
+        <div class="fan-preview" aria-hidden="true">
+          <div class="fan-card c1"></div>
+          <div class="fan-card c2"></div>
+          <div class="fan-card c3"></div>
+          <div class="fan-card c4"></div>
+          <div class="fan-card c5"></div>
+          <div class="pin"></div>
+        </div>
+      </div>
+
+      <div class="scroll-line">
+        <span></span>
+        <p>Scroll</p>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Products</p>
+          <h2>Color tools designed for brands, factories and paint systems.</h2>
+          <p>
+            Choose between full-page fan decks, striped decks, color books, charts, posters and printed brochures.
+          </p>
+        </div>
+
+        <div class="product-slider">
+          <button class="slider-btn prev" data-slider="products" data-direction="-1" aria-label="Previous product">‹</button>
+          <div class="product-track" id="productTrack">
+            <article class="product-card active">
+              <span class="number">01</span>
+              <div class="product-art full-page"></div>
+              <h3>Full-page fan decks</h3>
+              <p>One shade per page for clear, premium presentation.</p>
+              <a href="#">Discover more →</a>
+            </article>
+
+            <article class="product-card">
+              <span class="number">02</span>
+              <div class="product-art striped"></div>
+              <h3>Striped fan decks</h3>
+              <p>Multiple colors on every page with compact comparison.</p>
+              <a href="#">Discover more →</a>
+            </article>
+
+            <article class="product-card">
+              <span class="number">03</span>
+              <div class="product-art books"></div>
+              <h3>Color books</h3>
+              <p>Spiral and ring binding options for professional systems.</p>
+              <a href="#">Discover more →</a>
+            </article>
+
+            <article class="product-card">
+              <span class="number">04</span>
+              <div class="product-art posters"></div>
+              <h3>Color charts and posters</h3>
+              <p>Large visual reference tools with high impact layouts.</p>
+              <a href="#">Discover more →</a>
+            </article>
+
+            <article class="product-card">
+              <span class="number">05</span>
+              <div class="product-art brochures"></div>
+              <h3>Color brochures</h3>
+              <p>Multi-page catalog style material for marketing and sales.</p>
+              <a href="#">Discover more →</a>
+            </article>
+          </div>
+          <button class="slider-btn next" data-slider="products" data-direction="1" aria-label="Next product">›</button>
+        </div>
+
+        <div class="slider-counter">
+          <span id="productCurrent">1</span>
+          <span>/</span>
+          <span>5</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Markets -->
+    <section class="section markets" id="markets">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <p class="eyebrow">Markets</p>
+            <h2>Made for different color industries.</h2>
+          </div>
+          <p>
+            This section copies the idea of market cards: automotive, decorative, industry, wood, powder, effects and panels.
+          </p>
+        </div>
+
+        <div class="market-grid">
+          <article class="market-card">
+            <span>01</span>
+            <h3>Automotive</h3>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="market-card">
+            <span>02</span>
+            <h3>Decorative</h3>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="market-card">
+            <span>03</span>
+            <h3>Industry</h3>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="market-card">
+            <span>04</span>
+            <h3>Wood</h3>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="market-card">
+            <span>05</span>
+            <h3>Powder</h3>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="market-card">
+            <span>06</span>
+            <h3>Effects</h3>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="market-card">
+            <span>07</span>
+            <h3>Panels</h3>
+            <a href="#">Discover more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="project-cta">
+      <div class="container cta-box">
+        <div>
+          <p class="eyebrow light">Custom project</p>
+          <h2>Creativity has no limits.</h2>
+          <p>Send your idea and build a color sample project with your own format, colors and instructions.</p>
+        </div>
+        <a href="#contacts" class="btn btn-white">Contact us for more information</a>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head narrow">
+          <p class="eyebrow">Services</p>
+          <h2>Extra services around color sampling production.</h2>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">✦</div>
+            <h3>Formulation</h3>
+            <p>Solid, metallic, mica and pearlescent color formulation for accurate final results.</p>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">▣</div>
+            <h3>Storage / Assembly</h3>
+            <p>Organized storage and assembly workflows for custom sample projects.</p>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">↻</div>
+            <h3>System Updating</h3>
+            <p>Refresh older color systems by adding new shades launched in the market.</p>
+            <a href="#">Discover more</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">✉</div>
+            <h3>Mailing service</h3>
+            <p>Worldwide shipping and distribution support for finished color materials.</p>
+            <a href="#">Discover more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manufacturing Process -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <p class="eyebrow">Manufacturing Process</p>
+            <h2>From design to finished color sample.</h2>
+          </div>
+          <p>
+            Every step is organized with attention to color accuracy, print quality, assembly and packaging.
+          </p>
+        </div>
+
+        <div class="process-layout">
+          <div class="process-list" id="processList">
+            <button class="process-item active" data-step="0">
+              <span>01</span>
+              Color matching
+            </button>
+            <button class="process-item" data-step="1">
+              <span>02</span>
+              Color approval
+            </button>
+            <button class="process-item" data-step="2">
+              <span>03</span>
+              Color application
+            </button>
+            <button class="process-item" data-step="3">
+              <span>04</span>
+              Printing
+            </button>
+            <button class="process-item" data-step="4">
+              <span>05</span>
+              Quality control
+            </button>
+            <button class="process-item" data-step="5">
+              <span>06</span>
+              Assembly and packaging
+            </button>
+          </div>
+
+          <div class="process-panel">
+            <div class="process-visual" id="processVisual"></div>
+            <div>
+              <p class="process-number" id="processNumber">01</p>
+              <h3 id="processTitle">Color matching</h3>
+              <p id="processText">
+                Starting from a physical or digital reference, the color is matched and checked until the result is precise.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Who we are</p>
+          <h2>Specialists in color sampling since 1994.</h2>
+          <p>
+            This demo presents a clean company profile section for a color sample manufacturer working with automotive,
+            industrial, decorative and wood finishing sectors.
+          </p>
+          <a href="#contacts" class="btn btn-dark">Discover more</a>
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card big">
+            <span>30+</span>
+            <p>Years of experience</p>
+          </div>
+          <div class="about-card">
+            <span>7</span>
+            <p>Market sectors</p>
+          </div>
+          <div class="about-card">
+            <span>360°</span>
+            <p>Production support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts/Footer -->
+    <footer class="footer" id="contacts">
+      <div class="container footer-grid">
+        <div>
+          <a href="#" class="logo footer-logo">
+            <span class="logo-mark"></span>
+            <span class="logo-text">CPE</span>
+          </a>
+          <p>
+            Color sample landing page clone created with HTML, CSS and JavaScript.
+          </p>
+        </div>
+
+        <div>
+          <h4>Address</h4>
+          <p>Via Bedeschi, 15<br>24040 Chignolo d'Isola (BG) Italy</p>
+          <p>Via Marconi, 39<br>24040 Ponte San Pietro (BG) Italy</p>
+        </div>
+
+        <div>
+          <h4>Contacts</h4>
+          <p>Phone: +39 035 49 39 343</p>
+          <p>Email: info@colorproject-european.it</p>
+        </div>
+
+        <div>
+          <h4>Menu</h4>
+          <a href="#products">Products</a>
+          <a href="#markets">Markets</a>
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>Copyright © 2026. Demo project for practice.</p>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

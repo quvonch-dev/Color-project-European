@@ -1,0 +1,244 @@
+@media (max-width: 1180px) {
+  .product-track {
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+  }
+
+  .market-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .market-card {
+    min-height: 230px;
+  }
+
+  .market-card h3 {
+    writing-mode: initial;
+    transform: none;
+    min-height: auto;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    width: min(100% - 28px, 900px);
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav {
+    position: fixed;
+    left: 14px;
+    right: 14px;
+    top: 86px;
+    padding: 24px;
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 24px 80px rgba(17, 17, 17, 0.18);
+    display: grid;
+    gap: 18px;
+    transform: translateY(-20px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+  }
+
+  .nav.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav a {
+    font-size: 22px;
+  }
+
+  .hero-grid,
+  .section-head,
+  .split-head,
+  .process-layout,
+  .about-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 130px;
+  }
+
+  .fan-preview {
+    min-height: 430px;
+  }
+
+  .fan-card {
+    width: 170px;
+    height: 300px;
+  }
+
+  .section {
+    padding: 84px 0;
+  }
+
+  .section-head {
+    gap: 22px;
+  }
+
+  .process-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .process-visual {
+    min-height: 320px;
+  }
+
+  .cta-box,
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 760px) {
+  h1 {
+    font-size: 52px;
+  }
+
+  h2 {
+    font-size: 38px;
+  }
+
+  .nav-wrapper {
+    min-height: 76px;
+  }
+
+  .lang-select {
+    display: none;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-buttons {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .fan-preview {
+    min-height: 360px;
+  }
+
+  .fan-card {
+    width: 135px;
+    height: 245px;
+    border-radius: 20px;
+  }
+
+  .paint-1 {
+    width: 140px;
+    height: 140px;
+  }
+
+  .product-track {
+    display: flex;
+    gap: 0;
+    overflow: hidden;
+  }
+
+  .product-card {
+    min-width: 100%;
+    transform: translateX(0);
+  }
+
+  .product-card:not(.active) {
+    display: none;
+  }
+
+  .slider-btn {
+    display: block;
+  }
+
+  .market-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .market-card {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    min-height: 180px;
+  }
+
+  .service-grid,
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card.big {
+    min-height: 300px;
+  }
+
+  .process-panel {
+    padding: 20px;
+  }
+
+  .process-panel h3 {
+    font-size: 34px;
+  }
+
+  .footer-bottom div {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 22px, 450px);
+  }
+
+  h1 {
+    font-size: 44px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  .hero-text,
+  .split-head > p,
+  .section-head > p:last-child,
+  .about-grid p {
+    font-size: 16px;
+  }
+
+  .product-card,
+  .service-card,
+  .about-card {
+    border-radius: 24px;
+    padding: 22px;
+  }
+
+  .fan-preview {
+    min-height: 300px;
+  }
+
+  .fan-card {
+    width: 110px;
+    height: 210px;
+  }
+
+  .pin {
+    width: 38px;
+    height: 38px;
+  }
+}
